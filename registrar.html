@@ -47,7 +47,7 @@
 
                     <!-- IMAGE AREA 1: Top Wide Image (Matches Reference Screenshot 1) -->
                     <div class="mb-4">
-                        <img src="image 15.PNG"
+                        <img src="image\image 15.PNG"
                             alt="Dr. Isaiah K. Peh, Ag. College Registrar of St. Ambrose College of Education"
                             class="img-fluid w-100 rounded-3 shadow-sm opacity-100" />
                     </div>
@@ -60,12 +60,7 @@
                     </p>
 
                     <!-- Middle Block: Paragraphs Wrapping Right-Floated Image (Matches Reference Screenshot 2) -->
-                    <div class="clearfix mb-4">
-                        <!-- IMAGE AREA 2: Right-Floated Secondary Image -->
-                        <div class="col-12 col-md-5 float-md-end ms-md-4 mb-3">
-                            <img src="registrar-2.jpg" alt="Dr. Isaiah K. Peh in academic and administrative service"
-                                class="img-fluid w-100 rounded-3 shadow-sm opacity-100" />
-                        </div>
+                    <div>
 
                         <p class="fs-5 text-secondary lh-lg mb-3">
                             Dr. Peh’s academic and professional credentials span education, management, and human
@@ -96,7 +91,7 @@
                     </p>
 
                     <!-- Work Experience & Community Services -->
-                    <div class="card border-0 bg-white rounded-3 p-4 mb-4 shadow-sm">
+                    <div class="card border-0 bg-white rounded-0 p-4 mb-4 shadow-sm">
                         <h3 class="h4 fw-bold text-success mb-3">Work Experience and Community Services</h3>
                         <ul class="fs-5 text-secondary lh-lg mb-0 ps-3">
                             <li class="mb-2"><strong>2018 – 2019:</strong> Part-Time Lecturer – DHI College of
@@ -130,8 +125,7 @@
                     </div>
 
                     <!-- Duties and Responsibilities as College Registrar -->
-                    <div
-                        class="card border-0 border-start border-success border-4 bg-white rounded-3 p-4 mb-4 shadow-sm">
+                    <div class="card border-0  bg-white rounded-3 p-4 mb-4 shadow-sm">
                         <h3 class="h4 fw-bold text-success mb-3">Duties and Responsibilities as College Registrar</h3>
                         <ul class="fs-5 text-secondary lh-lg mb-0 ps-3">
                             <li class="mb-2">Head of the Office of the College Secretariat (Chief Administrative
@@ -141,7 +135,15 @@
                             <li class="mb-2">Secretary to the College Council, all Committees of Council, as well as all
                                 Statutory Committees of the College.</li>
                             <li class="mb-2">Responsible for ensuring the functioning of all Boards and Standing
-                                Committees of the College.</li>
+                                Committees of the College.
+                            </li>
+
+                            <!-- IMAGE AREA 2: Right-Floated Secondary Image -->
+                            <div class="col-12 col-md-5 float-md-end ms-md-4 mb-3">
+                                <img src="" alt="Dr. Isaiah K. Peh in academic and administrative service"
+                                    class="img-fluid w-100 rounded-3 shadow-sm opacity-100" />
+                            </div>
+
                             <li class="mb-2">
                                 In charge of all administrative, secretarial, and personnel matters of the College,
                                 which include:
@@ -163,48 +165,60 @@
                                 the Principal.</li>
                         </ul>
                     </div>
-
-                    <!-- Positions Held -->
-                    <div class="card border-0 bg-white rounded-3 p-4 mb-4 shadow-sm">
-                        <h3 class="h4 fw-bold text-success mb-3">Positions Held</h3>
-                        <ul class="fs-5 text-secondary lh-lg mb-0 ps-3">
-                            <li class="mb-2"><strong>2011 – 2012:</strong> S.R.C. President – St. Ambrose College of
-                                Education</li>
-                            <li class="mb-2"><strong>2011 – 2012:</strong> Association of Catholic Teacher Trainees
-                                (ACTT) – President</li>
-                            <li class="mb-2"><strong>2012 – 2014:</strong> Duadaso No. 2 Students’ Union – President
-                            </li>
-                            <li class="mb-2"><strong>2012 – 2014:</strong> Great Alliance Old Students’ Union –
-                                President</li>
-                            <li class="mb-2"><strong>2013 – 2014:</strong> Headteacher – Nymebekyere D/A Primary,
-                                Bia-West</li>
-                            <li class="mb-2"><strong>2014 – 2015:</strong> Conference of Heads of Basic Schools
-                                (Bia-West) – Public Relations Officer</li>
-                            <li class="mb-2"><strong>2014 – 2016:</strong> Headteacher – Asuontaa D/A Primary, Bia-West
-                            </li>
-                            <li class="mb-2"><strong>2016 – 2018:</strong> Form Master – Bia Senior High Technical,
-                                Debiso</li>
-                            <li class="mb-2"><strong>2016 – 2018:</strong> Standard Examiners’ Company – Public
-                                Relations Officer</li>
-                            <li class="mb-2"><strong>2018 – 2019:</strong> Part-Time Tutor – University of Education,
-                                Winneba (Sefwi Debiso Center)</li>
-                            <li class="mb-2"><strong>2019 – 2020:</strong> Part-Time Tutor – Catholic University College
-                                of Ghana, Fiapre</li>
-                            <li class="mb-2"><strong>2019 to Date:</strong> Tertiary Students’ Association, Duadaso No.
-                                2 – General Secretary</li>
-                            <li class="mb-2"><strong>2019 to Date:</strong> President – St. Ambrose Alumni Association
-                            </li>
-                            <li class="mb-2"><strong>2019 – 2021:</strong> Coordinator/Facilitator – Catholic University
-                                College of Ghana, Fiapre</li>
-                            <li class="mb-2"><strong>2019 – 2024:</strong> Human Resource Officer – St. Ambrose College
-                                of Education, Dormaa Akwamu</li>
-                            <li class="mb-0"><strong>2025 to Date:</strong> Ag. College Registrar – St. Ambrose College
-                                of Education, Dormaa Akwamu</li>
-                        </ul>
+                    <!-- Positions Held Accordion -->
+                    <div class="accordion shadow-sm rounded-3 mb-4 bg-white" id="positionsHeldAccordion">
+                        <div class="accordion-item border-0 rounded-3 overflow-hidden">
+                            <h3 class="accordion-header" id="headingPositionsHeld">
+                                <button class="accordion-button collapsed fw-bold fs-4 text-success bg-white"
+                                    type="button" data-bs-toggle="collapse" data-bs-target="#collapsePositionsHeld"
+                                    aria-expanded="false" aria-controls="collapsePositionsHeld">
+                                    Positions Held
+                                </button>
+                            </h3>
+                            <div id="collapsePositionsHeld" class="accordion-collapse collapse"
+                                aria-labelledby="headingPositionsHeld" data-bs-parent="#positionsHeldAccordion">
+                                <div class="accordion-body pt-2 pb-4 px-4">
+                                    <ul class="fs-5 text-secondary lh-lg mb-0 ps-3">
+                                        <li class="mb-2"><strong>2011 – 2012:</strong> S.R.C. President – St. Ambrose
+                                            College of Education</li>
+                                        <li class="mb-2"><strong>2011 – 2012:</strong> Association of Catholic Teacher
+                                            Trainees (ACTT) – President</li>
+                                        <li class="mb-2"><strong>2012 – 2014:</strong> Duadaso No. 2 Students’ Union –
+                                            President</li>
+                                        <li class="mb-2"><strong>2012 – 2014:</strong> Great Alliance Old Students’
+                                            Union – President</li>
+                                        <li class="mb-2"><strong>2013 – 2014:</strong> Headteacher – Nymebekyere D/A
+                                            Primary, Bia-West</li>
+                                        <li class="mb-2"><strong>2014 – 2015:</strong> Conference of Heads of Basic
+                                            Schools (Bia-West) – Public Relations Officer</li>
+                                        <li class="mb-2"><strong>2014 – 2016:</strong> Headteacher – Asuontaa D/A
+                                            Primary, Bia-West</li>
+                                        <li class="mb-2"><strong>2016 – 2018:</strong> Form Master – Bia Senior High
+                                            Technical, Debiso</li>
+                                        <li class="mb-2"><strong>2016 – 2018:</strong> Standard Examiners’ Company –
+                                            Public Relations Officer</li>
+                                        <li class="mb-2"><strong>2018 – 2019:</strong> Part-Time Tutor – University of
+                                            Education, Winneba (Sefwi Debiso Center)</li>
+                                        <li class="mb-2"><strong>2019 – 2020:</strong> Part-Time Tutor – Catholic
+                                            University College of Ghana, Fiapre</li>
+                                        <li class="mb-2"><strong>2019 to Date:</strong> Tertiary Students’ Association,
+                                            Duadaso No. 2 – General Secretary</li>
+                                        <li class="mb-2"><strong>2019 to Date:</strong> President – St. Ambrose Alumni
+                                            Association</li>
+                                        <li class="mb-2"><strong>2019 – 2021:</strong> Coordinator/Facilitator –
+                                            Catholic University College of Ghana, Fiapre</li>
+                                        <li class="mb-2"><strong>2019 – 2024:</strong> Human Resource Officer – St.
+                                            Ambrose College of Education, Dormaa Akwamu</li>
+                                        <li class="mb-0"><strong>2025 to Date:</strong> Ag. College Registrar – St.
+                                            Ambrose College of Education, Dormaa Akwamu</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
                     </div>
 
                     <!-- Duties / Responsibilities as Coordinator / Facilitator -->
-                    <div class="card border-0 bg-white rounded-3 p-4 mb-4 shadow-sm">
+                    <div class="card border-0 bg-white rounded-0 p-4 mb-4 shadow-sm">
                         <h3 class="h4 fw-bold text-success mb-3">Duties / Responsibilities as Coordinator / Facilitator
                         </h3>
                         <ul class="fs-5 text-secondary lh-lg mb-0 ps-3">
@@ -219,173 +233,6 @@
                             <li class="mb-0">Publication of students’ End-of-Semester Exams Results</li>
                         </ul>
                     </div>
-
-                    <!-- Colleges of Education, Ghana — Admission Section -->
-                    <div
-                        class="card border-0 border-start border-success border-4 bg-white rounded-3 p-4 mb-4 shadow-sm">
-                        <h3 class="h4 fw-bold text-success mb-2">Colleges of Education, Ghana</h3>
-                        <h4 class="h5 fw-bold text-dark mb-3">Admission into St. Ambrose College of Education, Dormaa
-                            Akwamu</h4>
-
-                        <!-- IMAGE AREA 3: Third Image Area in Admissions Section -->
-                        <div class="mb-4">
-                            <img src="registrar-3.jpg" alt="St. Ambrose College of Education campus and admissions"
-                                class="img-fluid w-100 rounded-3 shadow-sm opacity-100" />
-                        </div>
-
-                        <p class="fs-5 text-secondary lh-lg mb-3">
-                            St. Ambrose was established by the Catholic Diocese of Sunyani as a private College of
-                            Education in 2009. On Sunday, 21st November 2009, the first batch of students, two hundred
-                            and Thirty-Eight (238) in all, reported to St. Ambrose College of Education campus to begin
-                            their 3-year Diploma in Basic Education studies. Lectures begun in earnest on Monday, 30th
-                            November 2009 with students grouped into four classes. Tutors were drawn from Berekum
-                            College Education and nine Tutors were commuting from Berekum to teach in the first year.
-                            The College affiliated to University of Cape Coast.
-                        </p>
-
-                        <h5 class="fw-bold text-success mt-4 mb-2">Admission Requirements into St. Ambrose College of
-                            Education, Dormaa Akwamu</h5>
-                        <p class="fs-5 text-secondary lh-lg mb-3">
-                            The general admission requirements into the 4-Year Bachelor of Education (B. Ed) Programme
-                            are as follows:
-                        </p>
-
-                        <h6 class="fw-bold text-dark mb-2">A. WASSCE / SSSCE Applicants</h6>
-                        <ul class="fs-5 text-secondary lh-lg mb-3 ps-3">
-                            <li class="mb-2"><strong>i. WASSCE Holders:</strong> CREDIT PASSES (A1-C6) in six (6)
-                                subjects comprising Three (3) Core subjects, including English Language, Core
-                                Mathematics, Integrated Science or Social Studies and Three (3) Elective subjects
-                                relevant to the course of study.</li>
-                            <li class="mb-2"><strong>ii. SSSCE Holders:</strong> CREDIT PASSES (A-D) in six (6) subjects
-                                comprising Three (3) Core subjects, including English Language, Core Mathematics,
-                                Integrated Science or Social Studies, and Three (3) Elective subjects relevant to the
-                                course of study.</li>
-                            <li class="mb-0"><strong>Note:</strong> Candidates who are yet to write either the 2026
-                                WASSCE or TVET Certificate II Examinations can also apply as awaiting result applicants.
-                            </li>
-                        </ul>
-
-                        <h6 class="fw-bold text-dark mb-2">B. General Certificate of Education (GCE) Advance Level
-                            Applicants</h6>
-                        <p class="fs-5 text-secondary lh-lg mb-3">
-                            Applicants must: Have passes in three (3) subjects (at least, one of the passes should be
-                            Grade D or better), and also have credit passes (Grade 6) in five GCE Ordinary Level
-                            subjects including English Language, Mathematics, and a Science subject or a Social Science
-                            subject.
-                        </p>
-
-                        <h6 class="fw-bold text-dark mb-2">C. Advanced Business Certificate Examination (ABCE)
-                            Applicants</h6>
-                        <ul class="fs-5 text-secondary lh-lg mb-3 ps-3">
-                            <li class="mb-1">Have passes in three (3) subjects (at least, one of the passes should be
-                                Grade D or better).</li>
-                            <li class="mb-0">Have credit passes in five (5) subjects, including English Language,
-                                Mathematics, Integrated Science or Social Studies in the General Business Certificate
-                                Examination (GBCE).</li>
-                        </ul>
-
-                        <h6 class="fw-bold text-dark mb-2">D. Technical and Vocational Education and Training (TVET)
-                            Applicants</h6>
-                        <ul class="fs-5 text-secondary lh-lg mb-3 ps-3">
-                            <li class="mb-2"><strong>i.</strong> Have TVET Certificate II Examinations with Lower Credit
-                                (C-) or better in six (6) subjects made up of three (3) core subjects which include
-                                English, Mathematics, Integrated Science or Social Studies, and three (3) relevant
-                                Elective Subjects.</li>
-                            <li class="mb-2"><strong>ii.</strong> Possess Certificate II in three (3) relevant trade
-                                areas awarded by Technical Examinations Unit (TEU), National Vocational Training
-                                Institute (NVTI), City &amp; Guilds, and other authorised awarding bodies in addition to
-                                NABPTEX Certificate II in lieu of passes in English and Mathematics.</li>
-                            <li class="mb-2"><strong>iii.</strong> Have National Board for Professional and Technicians
-                                Examinations (NABPTEX) certificate II in relevant trade areas in addition to three (3)
-                                credit passes in WASSCE/SSSCE core subjects, including English and Mathematics.</li>
-                            <li class="mb-0"><strong>iv.</strong> Possess a National Certificate II qualification in
-                                Competency Based Training (CBT) in a relevant trade area awarded by TEU on the National
-                                TVET Qualification Framework (NTVETQF).</li>
-                        </ul>
-
-                        <h6 class="fw-bold text-dark mb-2">E. Foreign Qualifications</h6>
-                        <p class="fs-5 text-secondary lh-lg mb-3">
-                            All foreign qualifications should be referred to the Ghana Tertiary Education Commission
-                            (GTEC) for the determination of equivalences and eligibility for admission into the Colleges
-                            of Education in Ghana. <strong>Note:</strong> The American SAT, TOEFL, etc. cannot in
-                            themselves be acceptable as entry qualifications into Ghanaian tertiary educational
-                            institutions.
-                        </p>
-
-                        <h6 class="fw-bold text-dark mb-2">F. The Bachelor of Education Programmes currently offered at
-                            St. Ambrose College are the following:</h6>
-                        <ul class="fs-5 text-secondary lh-lg mb-3 ps-3">
-                            <li class="mb-1"><strong>I.</strong> 4-year Bachelor of Education in Primary Education</li>
-                            <li class="mb-2"><strong>II.</strong> 4-year Bachelor of Education in Junior High School
-                                (JHS) Education</li>
-                            <li class="mb-0"><strong>Note:</strong> The JHS option provides applicants with the
-                                opportunity to specialize in a particular subject area to enable them teach at the JHS
-                                level after graduation. The subjects include Science, Agric. Science, Mathematics, ICT,
-                                Home Economics, Music, Visual Arts, Social Studies, Geography, History, English,
-                                Ghanaian Language (Asante-Twi).</li>
-                        </ul>
-
-                        <h6 class="fw-bold text-dark mb-2">H. Online Application Procedure:</h6>
-                        <ul class="fs-5 text-secondary lh-lg mb-3 ps-3">
-                            <li class="mb-2"><strong>a.</strong> Applicants can make a payment of into the Colleges of
-                                Education, Ghana Account at any Branch of the Consolidated Bank, Ghana (CBG) Limited.
-                            </li>
-                            <li class="mb-2"><strong>b.</strong> Applicants can also make payment through mobile money
-                                wallet: Tigo Cash, Telecel (Vodafone) cash, Airtel Money, and MTN Mobile Money by
-                                dialing short code <code>*924*8#</code> from all networks.</li>
-                            <li class="mb-0">
-                                Upon payment, applicants will receive the following key information:
-                                <ul class="mt-1 mb-0">
-                                    <li><strong>a.</strong> Personal Identification Number (PIN).</li>
-                                    <li><strong>b.</strong> An Admission Application Serial Number.</li>
-                                    <li><strong>c.</strong> The Admission Website Address: <a
-                                            href="https://admission.coeportal.edu.gh" target="_blank"
-                                            rel="noopener noreferrer">https://admission.coeportal.edu.gh</a></li>
-                                </ul>
-                            </li>
-                        </ul>
-
-                        <h6 class="fw-bold text-dark mb-2">GUIDELINES FOR COMPLETING THE ONLINE APPLICATION PROCESS</h6>
-                        <ul class="fs-5 text-secondary lh-lg mb-4 ps-3">
-                            <li class="mb-2">Applicants should use the PIN to visit the Colleges of Education admission
-                                website: <a href="https://admission.coeportal.edu.gh" target="_blank"
-                                    rel="noopener noreferrer">https://admission.coeportal.edu.gh</a> and follow specific
-                                guidelines to fill the online application form.</li>
-                            <li class="mb-2">Applicants are advised to read and ensure that they fully understand all
-                                relevant instructions especially programmes offered in a particular college before
-                                completing the application form.</li>
-                            <li class="mb-2">Applicants are to note that application forms which are not properly
-                                completed will not be processed.</li>
-                            <li class="mb-2">Applicants should select 1st, 2nd, and 3rd choice of three Colleges of
-                                Education in order of their preference for their programme of study, and must select any
-                                one of the Ghanaian languages offered in a particular college.</li>
-                            <li class="mb-2">After completing the online application form, an applicant will need to
-                                print a copy which should be sent with one passport photograph and copy/copies of their
-                                results slip(s) (where available) by EMS priority envelope obtainable from Ghana Post
-                                nationwide and addressed to: The principal of the applicant’s first College of choice.
-                            </li>
-                            <li class="mb-2">Applicants will be notified of the receipt of their applications by SMS
-                                (text message) and should therefore provide correct and reliable mobile phone numbers
-                                when completing the application form online.</li>
-                            <li class="mb-2">Successful Applicants will receive admission offer notifications by SMS
-                                through their phone number provided during the application process.</li>
-                            <li class="mb-0">Applicants are to note that the Colleges of Education will verify their
-                                results from the West African Examinations Council (WAEC) as part of the admission
-                                process. Applicants found to have submitted fake or falsified documents in support of
-                                their applications will be made to face the legal consequences of their actions.</li>
-                        </ul>
-
-                        <div class="border-top pt-3 mt-3 fs-5 text-secondary">
-                            <p class="mb-1">For any further information, please contact;</p>
-                            <p class="fw-bold text-dark mb-0">The Executive Secretary</p>
-                            <p class="mb-0">PRINCOF Secretariat</p>
-                            <p class="mb-2">P.O. Box MB 47 Ministries Post Office Accra.</p>
-                            <p class="mb-1"><strong>Mobile:</strong> +233(0)554832453/+233(0)500940420</p>
-                            <p class="mb-0"><strong>Email:</strong> <a href="mailto:princof.sec@outlook.com"
-                                    class="text-decoration-none">princof.sec@outlook.com</a></p>
-                        </div>
-                    </div>
-
                 </div>
             </div>
         </section>
