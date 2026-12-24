@@ -44,7 +44,7 @@
 
                     <!-- Top Image -->
                     <div class="mb-4">
-                        <img src="image/Registrar.PNG"
+                        <img src="_webfilx/_visualx/images/Management/2026/Management-images/Registrar.jpg"
                             alt="Dr. Isaiah K. Peh, Ag. College Registrar of St. Ambrose College of Education"
                             class="img-fluid w-100 rounded-3 shadow-sm object-fit-cover" />
                     </div>

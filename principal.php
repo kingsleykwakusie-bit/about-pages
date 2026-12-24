@@ -51,7 +51,7 @@
         <main class="container py-4">
             <div class="card border-0 shadow-sm overflow-hidden mb-4">
                 <div class="ratio ratio-4x3">
-                    <img src="image/Principal 1.PNG" alt="Very Rev. Fr. Dr. George Kwasi Kyeremeh"
+                    <img src="_webfilx/_visualx/images/Management/2026/Management-images/Principal 1.jpg" alt="Very Rev. Fr. Dr. George Kwasi Kyeremeh"
                         class="w-100 h-100 object-fit-cover" />
                 </div>
             </div>
@@ -63,7 +63,7 @@
                 <div class="clearfix">
                     <!-- Floated Portrait & Contact Card -->
                     <div class="card border bg-white float-md-end ms-md-4 mb-3 col-12 col-md-4 overflow-hidden">
-                        <img src="image/Principal 2.PNG" alt="Very Rev. Fr. Dr. George Kwasi Kyeremeh"
+                        <img src="_webfilx/_visualx/images/Management/2026/Management-images/Principal 2.jpg" alt="Very Rev. Fr. Dr. George Kwasi Kyeremeh"
                             class="img-fluid w-100 object-fit-cover" />
                         <div class="pt-3 px-3 pb-3 small">
                             <p class="mb-2">
@@ -169,7 +169,7 @@
                         <div class="clearfix mb-4">
                             <!-- Portrait floated to the LEFT so text flows on the RIGHT-HAND SIDE -->
                             <div class="col-12 col-md-4 float-md-start me-md-4 mb-3">
-                                <img src="image/Principal 3.PNG" alt="Very Rev. Fr. Dr. George Kwasi Kyeremeh"
+                                <img src="_webfilx/_visualx/images/Management/2026/Management-images/Principal 3.jpg" alt="Very Rev. Fr. Dr. George Kwasi Kyeremeh"
                                     class="img-fluid w-100 rounded-3 shadow-sm opacity-100" />
                             </div>
 
@@ -208,7 +208,7 @@
                     <div class="col-12 col-md-6">
                         <figure class="figure w-100 mb-0">
                             <div class="ratio ratio-4x3 overflow-hidden rounded-3 shadow-sm mb-2">
-                                <img src="image/Principal 4.PNG" alt="Very Rev. Fr. Dr. George Kwasi Kyeremeh with College Officials"
+                                <img src="_webfilx/_visualx/images/Management/2026/Management-images/Principal 4.jpg" alt="Very Rev. Fr. Dr. George Kwasi Kyeremeh with College Officials"
                                     class="w-100 h-100 object-fit-cover" />
                             </div>
                             <figcaption class="figure-caption fw-semibold text-black fs-6">
@@ -221,7 +221,7 @@
                     <div class="col-12 col-md-6">
                         <figure class="figure w-100 mb-0">
                             <div class="ratio ratio-4x3 overflow-hidden rounded-3 shadow-sm mb-2">
-                                <img src="image/Principal 5.PNG"
+                                <img src="_webfilx/_visualx/images/Management/2026/Management-images/Principal 5.jpg"
                                     alt="Very Rev. Fr. Dr. George Kwasi Kyeremeh with dignitaries at Congregation"
                                     class="w-100 h-100 object-fit-cover" />
                             </div>
@@ -243,25 +243,25 @@
                         <div class="carousel-inner mt-0">
                             <div class="carousel-item active">
                                 <div class="bg-white">
-                                    <img src="image/Principal 6.PNG" class="d-block"
+                                    <img src="_webfilx/_visualx/images/Management/2026/Management-images/Principal 6.jpg" class="d-block"
                                         alt="Very Rev. Fr. Dr. George Kwasi Kyeremeh">
                                 </div>
                             </div>
                             <div class="carousel-item">
                                 <div class="bg-white">
-                                    <img src="image/Principal 7.PNG" class="d-block"
+                                    <img src="_webfilx/_visualx/images/Management/2026/Management-images/Principal 7.jpg" class="d-block"
                                         alt="Very Rev. Fr. Dr. George Kwasi Kyeremeh with College Officials">
                                 </div>
                             </div>
                             <div class="carousel-item">
                                 <div class="bg-white">
-                                    <img src="image/Principal 8.PNG" class="d-block"
+                                    <img src="_webfilx/_visualx/images/Management/2026/Management-images/Principal 8.jpg" class="d-block"
                                         alt="Very Rev. Fr. Dr. George Kwasi Kyeremeh with College Officials">
                                 </div>
                             </div>
                             <div class="carousel-item">
                                 <div class="bg-white">
-                                    <img src="image/Principal 9.PNG" class="d-block"
+                                    <img src="_webfilx/_visualx/images/Management/2026/Management-images/Principal 9.jpg" class="d-block"
                                         alt="Very Rev. Fr. Dr. George Kwasi Kyeremeh with College Officials">
                                 </div>
                             </div>
@@ -425,7 +425,7 @@
                             <!-- Floated Portrait Card -->
                             <div
                                 class="h-100 card border-0 bg-transparent float-md-end ms-md-4 mb-3 col-12 col-md-5 overflow-hidden">
-                                <img src="image/Principal 9.PNG" alt="Very Rev. Fr. Dr. George Kwasi Kyeremeh"
+                                <img src="_webfilx/_visualx/images/Management/2026/Management-images/Principal-Student.jpg" alt="Very Rev. Fr. Dr. George Kwasi Kyeremeh"
                                     class="img-fluid rounded-3 w-100 object-fit-cover h-100" />
                             </div>
 

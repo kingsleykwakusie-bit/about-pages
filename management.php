@@ -33,7 +33,7 @@
 
     <div class="container" style="margin-top: -3.5rem;">
         <div class="card border-0 shadow overflow-hidden col-md-12">
-            <img src="image/Management.PNG" alt="St. Ambrose College of Education Management and Campus"
+            <img src="_webfilx/_visualx/images/Management/2026/Management-images/Management.jpg" alt="St. Ambrose College of Education Management and Campus"
                 class="img-fluid w-100 object-fit-cover opacity-100" style="max-height: 750px;" />
         </div>
     </div>

@@ -65,14 +65,14 @@
                         <div class="row g-4">
                             <div class="col-12 col-md-6">
                                 <figure class="figure w-100 mb-0">
-                                    <img src="image/Librarian 1.PNG"
+                                    <img src="_webfilx/_visualx/images/Management/2026/Management-images/Librarian 1.jpg"
                                         class="figure-img img-fluid w-100 rounded-3 shadow-sm mb-2"
                                         alt="Acting College Librarian at St. Ambrose College of Education">
                             </div>
 
                             <div class="col-12 col-md-6">
                                 <figure class="figure w-100 mb-0">
-                                    <img src="image/Librarian 4.PNG"
+                                    <img src="_webfilx/_visualx/images/Management/2026/Management-images/Librarian 4.jpg"
                                         class="figure-img img-fluid w-100 rounded-3 shadow-sm mb-2"
                                         alt="College Leadership and Library Administration">
                                 </figure>
@@ -80,7 +80,7 @@
 
                             <div class="col-12 col-md-6">
                                 <figure class="figure w-100 mb-0">
-                                    <img src="image/Librarian 5.PNG"
+                                    <img src="_webfilx/_visualx/images/Management/2026/Management-images/Librarian 5.jpg"
                                         class="figure-img img-fluid w-100 rounded-3 shadow-sm mb-2"
                                         alt="Institutional Ceremony at St. Ambrose College of Education">
                                 </figure>
@@ -88,7 +88,7 @@
 
                             <div class="col-12 col-md-6">
                                 <figure class="figure w-100 mb-0">
-                                    <img src="image/Librarian 2.PNG"
+                                    <img src="_webfilx/_visualx/images/Management/2026/Management-images/Librarian 2.jpg"
                                         class="figure-img img-fluid w-100 rounded-3 shadow-sm mb-2"
                                         alt="Information Literacy and Research Support">
                                 </figure>

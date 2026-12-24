@@ -41,7 +41,7 @@
 
                         <div class="col-12 col-lg-9">
                             <div class="mb-4">
-                                <img src="image/Vice-Principal 1.PNG"
+                                <img src="_webfilx/_visualx/images/Management/2026/Management-images/Vice-Principal 1.jpg"
                                     alt="Dr. Samuel Kingsford Twene, Vice-Principal of St. Ambrose College of Education"
                                     class="img-fluid w-100 rounded-0 shadow-sm opacity-100" />
                             </div>
@@ -91,7 +91,7 @@
 
                                 <div class="clearfix">
                                     <div class="col-12 col-md-5 float-md-end ms-md-4 mb-3">
-                                        <img src="image/Vice-Principal 2.PNG" alt="Dr. Samuel Kingsford Twene at St. Ambrose College of Education"
+                                        <img src="_webfilx/_visualx/images/Management/2026/Management-images/Vice-Principal 2.jpg" alt="Dr. Samuel Kingsford Twene at St. Ambrose College of Education"
                                             class="img-fluid w-100 rounded-3 shadow-sm opacity-100" />
                                     </div>
 

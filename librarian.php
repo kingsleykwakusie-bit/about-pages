@@ -64,7 +64,7 @@
 
                         <!-- 1. Large Top Hero Image -->
                         <div class="mb-4">
-                            <img src="image/Librarian 1.PNG"
+                            <img src="_webfilx/_visualx/images/Management/2026/Management-images/Librarian 1.jpg"
                                 alt="Mr. Judius Maabobr-Zume Baada, Acting College Librarian of St. Ambrose College of Education"
                                 class="img-fluid w-100 rounded-3 shadow-sm" />
                         </div>
@@ -153,11 +153,11 @@
                         <!-- 5. Two-Column Photo Row -->
                         <div class="row g-4 my-4">
                             <div class="col-12 col-md-6">
-                                <img src="image/Librarian 2.PNG" class="img-fluid w-100 rounded-3 shadow-sm"
+                                <img src="_webfilx/_visualx/images/Management/2026/Management-images/Librarian 2.jpg" class="img-fluid w-100 rounded-3 shadow-sm"
                                     alt="College Library leadership and academic support at St. Ambrose College of Education">
                             </div>
                             <div class="col-12 col-md-6">
-                                <img src="image/Librarian 3.PNG" class="img-fluid w-100 rounded-3 shadow-sm"
+                                <img src="_webfilx/_visualx/images/Management/2026/Management-images/Librarian 3.jpg" class="img-fluid w-100 rounded-3 shadow-sm"
                                     alt="St. Ambrose College of Education Library resources and staff">
                             </div>
                         </div>

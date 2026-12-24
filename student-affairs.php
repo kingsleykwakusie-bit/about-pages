@@ -52,7 +52,7 @@
 
                 <div class="col-lg-9">
                     <div class="mb-4">
-                        <img src="image/Student-Affair 1.PNG" alt="Ms. Bertha Azaare Akutah, Students' Affairs Officer"
+                        <img src="_webfilx/_visualx/images/Management/2026/Management-images/Student-Affairs 1.jpg" alt="Ms. Bertha Azaare Akutah, Students' Affairs Officer"
                             class="img-fluid rounded-3 shadow-sm w-100">
                     </div>
 
@@ -230,7 +230,7 @@
                             
                             <div class="clearfix">
                                 <figure class="figure float-md-end ms-md-4 mb-3 col-12 col-md-5 col-lg-4">
-                                    <img src="image/Student-Affairs 2.PNG" class="figure-img img-fluid rounded-3 shadow-sm w-100"
+                                    <img src="_webfilx/_visualx/images/Management/2026/Management-images/Student-Affairs 2.jpg" class="figure-img img-fluid rounded-3 shadow-sm w-100"
                                     alt="Student support and campus life activities">
                                     <figcaption class="figure-caption small text-secondary text-center mt-1">
                                         Student support and campus life activities at St. Ambrose College of Education
